@@ -286,3 +286,15 @@ details p { padding: 0 22px 22px; color: var(--ink-2); max-width: 46em; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* The day's reading on a wallpaper page. Measure is held near 68ch: this is the only
+   run of prose on the site, and the page's columns are sized for type a line or two long. */
+.reading { padding-block: 8px 44px; }
+.reading-in { max-width: 68ch; padding: 28px 30px; border-radius: 18px; border: 1px solid var(--line); background: var(--glass); }
+.reading-in h2 { font-size: clamp(24px, 2.8vw, 32px); margin: 10px 0 20px; }
+.reading-in h3 { margin: 22px 0 8px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.reading-in h3:first-of-type { margin-top: 0; }
+.reading-in p { color: var(--ink-2); font-size: 16px; line-height: 1.7; }
+.reading-more { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-3) !important; }
+.topics { margin-top: 14px; font-size: 14px; color: var(--ink-3); }
+.topics a { color: var(--gold); }
